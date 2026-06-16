@@ -1,0 +1,20 @@
+{
+  "validation_criteria": {
+    "channels": 2,
+    "sample_rate": 48000,
+    "bit_depth": 24,
+    "target_loudness": -17.0,
+    "loudness_tolerance": 0.5,
+    "max_true_peak": -1.0
+  },
+  "export_settings": {
+    "default_export_directory": "./exports",
+    "auto_save_results": false,
+    "include_timestamp": true
+  },
+  "ui_settings": {
+    "theme": "modern",
+    "show_progress": true,
+    "auto_clear_on_new_validation": false
+  }
+}

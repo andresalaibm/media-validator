@@ -1,0 +1,26 @@
+# Media Validator - Python Dependencies
+
+# GUI Framework with drag-and-drop support
+tkinterdnd2==0.3.0
+
+# Audio/Video processing (FFmpeg wrapper)
+# Note: FFmpeg must be installed separately on the system
+# Download from: https://ffmpeg.org/download.html
+
+# Standard library modules used (no installation needed):
+# - wave
+# - subprocess
+# - json
+# - csv
+# - threading
+# - datetime
+# - pathlib
+# - dataclasses
+# - tempfile
+
+# For building executables
+# Using latest version compatible with Python 3.14
+pyinstaller>=6.15.0
+
+# Optional: For better cross-platform support
+# pillow==10.1.0  # For icon support in builds
