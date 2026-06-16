@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Application specific
+exports/
+input/
+output/
+test_audio/
+sample_files/
+*.log
+
+# Documentation (not needed in container)
+*.md
+!README.md
+
+# Build files
+*.spec
+*.bat
+*.sh
+*.dmg
+*.pkg
+*.app
+*.exe
+
+# Test files
+test_*.py
+debug_*.py

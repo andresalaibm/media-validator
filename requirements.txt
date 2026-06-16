@@ -1,6 +1,10 @@
 # Media Validator - Python Dependencies
 
-# GUI Framework with drag-and-drop support
+# Web Framework (for Streamlit web app)
+streamlit>=1.28.0
+pandas>=2.0.0
+
+# Desktop GUI Framework with drag-and-drop support (optional)
 tkinterdnd2==0.3.0
 
 # Audio/Video processing (FFmpeg wrapper)
@@ -18,7 +22,7 @@ tkinterdnd2==0.3.0
 # - dataclasses
 # - tempfile
 
-# For building executables
+# For building executables (desktop version)
 # Using latest version compatible with Python 3.14
 pyinstaller>=6.15.0
 

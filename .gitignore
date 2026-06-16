@@ -67,4 +67,8 @@ temp/
 *.app
 *.exe
 
+# Streamlit
+.streamlit/
+*.streamlit/
+
 # Made with Bob
