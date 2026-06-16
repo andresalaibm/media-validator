@@ -248,7 +248,8 @@ class MediaValidator:
                 progress_callback(60, "Validando propriedades básicas...")
             channels_pass = self._validate_channels(channels)
             sample_rate_pass = self._validate_sample_rate(sample_rate)
-            bit_depth_pass = self._validate_bit_depth(bit_depth)
+            # MP3 files don't have meaningful bit depth, so always pass
+            bit_depth_pass = True if file_type == "MP3" else self._validate_bit_depth(bit_depth)
             
             # Calculate loudness metrics (this is the longest operation)
             # Pass progress callback to show detailed progress during loudness measurement
@@ -278,13 +279,22 @@ class MediaValidator:
             # Determine final result
             if progress_callback:
                 progress_callback(95, "Gerando resultado final...")
-            final_result = "PASS" if all([
-                channels_pass,
-                sample_rate_pass,
-                bit_depth_pass,
-                loudness_pass,
-                true_peak_pass
-            ]) else "FAIL"
+            # For MP3, bit_depth is not considered in final result
+            if file_type == "MP3":
+                final_result = "PASS" if all([
+                    channels_pass,
+                    sample_rate_pass,
+                    loudness_pass,
+                    true_peak_pass
+                ]) else "FAIL"
+            else:
+                final_result = "PASS" if all([
+                    channels_pass,
+                    sample_rate_pass,
+                    bit_depth_pass,
+                    loudness_pass,
+                    true_peak_pass
+                ]) else "FAIL"
             
             if progress_callback:
                 progress_callback(100, "Validação concluída!")
